@@ -1,0 +1,1139 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    background-color: ghostwhite;
+}
+
+/* Header Section Design */
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9)), url(https://kit.creativemox.com/gambit/wp-content/uploads/sites/10/2023/10/chess-board-game-e1698215305281.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 100px;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+    padding: 30px 100px;
+}
+
+nav img {
+    height: 42px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+li a {
+    text-decoration: none;
+}
+
+li a {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.btn {
+    cursor: pointer;
+}
+
+
+#btn-01 {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 15px 20px;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+#btn-01:hover {
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+    padding-left: 150px;
+    padding-bottom: 100px;
+}
+
+.banner-para {
+    color: white;
+}
+
+.banner-para h6 {
+    color: white;
+    text-transform: uppercase;
+    color: #C4AF78;
+    font-size: 16px;
+}
+
+.banner-para h1 {
+    font-size: 61px;
+    width: 60%;
+    margin-top: 1%;
+}
+
+.banner-para p {
+    width: 50%;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+#btn-02 {
+    background-color: #C4AF78;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 30px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+#btn-02:hover {
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+}
+
+.icons {
+    transform: rotate(90deg);
+    display: flex;
+    font-size: 18px;
+    list-style-type: none;
+}
+
+.icons a {
+    text-decoration: none;
+    color: white;
+    display: inline-flex;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+.icons i {
+    color: #C4AF78;
+}
+
+a:hover {
+    color: #C4AF78;
+    transition: 0.5s;
+}
+
+span:hover {
+    color: #C4AF78;
+    transition: 0.5s;
+}
+
+
+/*  Section-01 Design */
+.section-01 {
+    box-shadow: -1px -1px 27px -2px rgba(0, 0, 0, 0.64);
+    -webkit-box-shadow: -1px -1px 27px -2px rgba(0, 0, 0, 0.64);
+    -moz-box-shadow: -1px -1px 27px -2px rgba(0, 0, 0, 0.64);
+    margin-top: -80px;
+    padding: 40px 0;
+    width: 80%;
+    position: relative;
+    top: 90%;
+    left: 10%;
+    background-color: white;
+
+}
+
+.overview {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+
+}
+
+.members h1 {
+    font-size: 42px;
+    color: #C4AF78;
+}
+
+.members p {
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+/* Section 02 Design */
+
+.section-02 {
+    margin: 120px 0 140px 0;
+    padding: 0px 130px;
+}
+
+.section-02-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.who {
+    color: #C4AF78;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 10px 0;
+    text-transform: uppercase;
+}
+
+.intro h1 {
+    font-size: 40px;
+    width: 90%;
+    margin: 10px 0;
+}
+
+.chessicons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.chessicons i {
+    font-size: 24px;
+}
+
+.section-02-para {
+    width: 50%;
+}
+
+.section-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrsYvzzWbrCSvrbi6XIVt3RirzwbPq9C4Sqw&s);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    width: 85%;
+    padding: 0 60px;
+}
+
+.sign {
+    width: 150px;
+    margin: 10px 0;
+}
+
+.card-para h2 {
+    margin: 15px 0;
+}
+
+.card-para p {
+    margin: 15px 0;
+}
+
+.card-para h3 {
+    margin: 15px 0;
+}
+
+.card-img {
+    width: 350px;
+}
+
+
+/* Section 03 Design */
+.section-03 {
+    background-color: black;
+}
+
+.section-03-main {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(https://kit.creativemox.com/gambit/wp-content/uploads/sites/10/2023/10/moving-chess-piece-e1697916134375.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    color: white;
+    padding: 100px 200px 80px 700px;
+}
+
+.section-03 h1 {
+    margin: 20px 0;
+    font-size: 40px;
+}
+
+.section-03 p {
+    margin: 20px 0;
+}
+
+#btn-03 {
+    margin: 20px 0;
+    background-color: transparent;
+    padding: 12px 36px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 2px solid white;
+    color: white;
+    text-transform: uppercase;
+}
+
+#btn-03:hover {
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+}
+
+.fam-brands {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 90px 60px;
+    gap: 40px;
+    align-items: center;
+}
+
+.brands {
+    color: white;
+    width: 38%;
+}
+
+.brands h2 {
+    font-size: 31px;
+}
+
+.line-02 {
+    border: #C4AF78 3px solid;
+    width: 60px;
+    margin: 30px 0 20px 0px;
+}
+
+.logo-imgs {
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo-imgs img {
+    width: 200px;
+    border: 1px solid white;
+    padding: 20px;
+    height: 90px;
+    opacity: 0.3;
+}
+
+
+/* Section 04 Design */
+.rivalry {
+    width: 350px;
+    border-radius: 50%;
+}
+
+/* Section 05 Design */
+.section-05 {
+    padding: 0px 100px;
+}
+
+.our-offers {
+    text-align: center;
+    margin: 0 0 60px 0;
+}
+
+.our-offers p {
+    color: #C4AF78;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.our-offers h2 {
+    font-size: 39px;
+    font-weight: 600;
+}
+
+.all-courses {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.offer-card {
+    background-color: black;
+    color: white;
+    width: 400px;
+    padding: 40px 20px;
+}
+
+.offer-card i {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+
+.offer-card h2 {
+    font-weight: 300;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.card-01 {
+    width: 400px;
+}
+
+.card-01 img {
+    width: 400px;
+}
+
+.card-body {
+    background-color: white;
+    color: black;
+    padding: 40px;
+}
+
+.card-body h1 {
+    font-size: 33px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.card-body p {
+    margin-bottom: 20px;
+}
+
+.card-body button {
+    margin-top: 14px;
+    margin-bottom: 13px;
+    padding: 13px 36px;
+    background-color: black;
+    color: white;
+    border: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.card-body button:hover {
+    background-color: darkgray;
+    transition: 0.5s;
+}
+
+
+/* Section 06 Design */
+.section-06 {
+    margin-top: 150px;
+    padding: 70px 0px 50px 110px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9)), url(https://kit.creativemox.com/gambit/wp-content/uploads/sites/10/2023/10/chess-board-game-concept-for-competition-and-strategy-6-e1698108470123.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    color: white;
+}
+
+.trophy {
+    display: flex;
+    justify-content: space-between;
+}
+
+.why-us {
+    width: 95%;
+    padding: 30px 0;
+}
+
+.why-us p {
+    color: #C4AF78;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.why-us h1 {
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 30px;
+}
+
+#why-us-para {
+    color: white;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.speciality-01 {
+    display: flex;
+    gap: 30px;
+}
+
+.speciality-02 {
+    display: flex;
+    gap: 30px;
+}
+
+.qualification {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.qualification i {
+    font-size: 25px;
+}
+
+.trophy-img img {
+    width: 600px;
+    margin-top: -200px;
+}
+
+
+/* Section-07 Design */
+.section-07 {
+    margin: 100px 0;
+    background-color: whitesmoke;
+    padding: 10px 130px;
+}
+
+.facility {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.facility-card {
+    width: 300px;
+    background-color: white;
+    color: black;
+    border: 4px solid black;
+    text-align: center;
+    padding: 90px 10px;
+}
+
+.facility-card-02 {
+    width: 300px;
+    background-color: black;
+    color: white;
+    border: none;
+    text-align: center;
+    padding: 90px 10px;
+}
+
+.facility-card-02 h2 {
+    margin: 10px 0;
+    font-size: larger;
+}
+
+.facility-card-02 p {
+    font-size: 15px;
+}
+
+
+/* Section 08 Design */
+.section-08 {
+    margin: 100px 0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.9)), url(https://kit.creativemox.com/gambit/wp-content/uploads/sites/10/2023/10/chess-player-hitting-the-chess-clock-e1697916105818.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 100px;
+}
+
+.reviews {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.reviews p {
+    color: #C4AF78;
+    margin: 15px 0;
+    font-weight: 800;
+}
+
+.reviews h1 {
+    margin: 15px 0;
+    font-size: 40px;
+}
+
+#sec-08-p {
+    color: black;
+    font-weight: normal;
+}
+
+.customers {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.review-card {
+    width: 400px;
+    text-align: center;
+    background-color: white;
+    padding: 30px;
+}
+
+.review-card img {
+    width: 100px;
+    border-radius: 50%;
+    margin: 10px 0;
+}
+
+.review-body h4 {
+    margin: 10px 0 0 0;
+    font-size: 21px;
+}
+
+.review-body small {
+    font-size: 17px;
+}
+
+.review-body i {
+    margin-top: 10px;
+}
+
+.review-body p {
+    margin-top: 20px;
+}
+
+/* Section 09 Design */
+.section-09 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url(https://kit.creativemox.com/gambit/wp-content/uploads/sites/10/2023/10/chess-pieces-on-a-dark-background-1-e1697913879398.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 130px;
+    margin: 100px 10px;
+}
+
+.future-training {
+    width: 46%;
+}
+
+.future-training h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.future-training p {
+    margin: 20px 0;
+}
+
+
+/* Footer Section design */
+
+footer {
+    background-color: whitesmoke;
+}
+
+.footer-body {
+    padding: 50px 80px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.connect {
+    width: 25%;
+}
+
+.connect img {
+    width: 200px;
+}
+
+.connect i {
+    font-size: 23px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.connect i:hover {
+    transition: 0.3s;
+    scale: 1.3;
+}
+
+.connect p {
+    margin: 10px 0;
+}
+
+.company h3 {
+    font-size: 25px;
+}
+
+
+.footer-list {
+    color: black;
+    list-style-type: none;
+}
+
+.footer-list li {
+    margin-top: 10px;
+}
+
+.footer-list li a {
+    color: black;
+    font-weight: normal;
+}
+
+.mail-us {
+    width: 25%;
+}
+
+.mail-us h3 {
+    font-size: 25px;
+}
+
+.mail-us p {
+    font-size: 16px;
+    color: darkgray;
+    margin: 10px 0;
+}
+
+.mail-us input {
+    margin: 10px 0;
+    height: 35px;
+    width: 100%;
+    font-size: 17px;
+    padding-left: 10px;
+}
+
+.mail-us button {
+    margin: 10px 0;
+    height: 35px;
+    width: 100%;
+    background-color: white;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.mail-us button:hover {
+    background-color: black;
+    color: white;
+    transition: 0.4s;
+}
+
+.footer-end {
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+    padding: 30px 120px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-end p {
+    font-size: medium;
+    font-weight: normal;
+}
+
+.footer-end-list {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+}
+
+.footer-end-list li a {
+    font-size: medium;
+    font-weight: normal;
+}
+/* Responsive design start */
+.hamburger {
+    display: none;
+    background: transparent;
+    border: 2px solid #C4AF78;
+    color: white;
+    font-size: 22px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-left: auto;
+}
+
+@media screen and (max-width: 1200px) {
+    nav {
+        padding: 30px 50px;
+    }
+
+    .banner {
+        padding-left: 60px;
+        padding-right: 30px;
+    }
+
+    .banner-para h1 {
+        width: 80%;
+        font-size: 50px;
+    }
+
+    .banner-para p {
+        width: 70%;
+    }
+
+    .section-02 {
+        padding: 0 50px;
+    }
+
+    .section-03-main {
+        padding: 80px 80px 80px 45%;
+    }
+
+    .section-05,
+    .section-07 {
+        padding: 0 40px;
+    }
+
+    .all-courses {
+        justify-content: center;
+    }
+
+    .section-06 {
+        padding: 60px 40px;
+    }
+
+    .trophy-img img {
+        width: 450px;
+        margin-top: -120px;
+    }
+
+    .customers {
+        flex-wrap: wrap;
+        gap: 30px;
+        padding: 0 30px;
+    }
+
+    .section-09 {
+        padding: 70px 60px;
+    }
+
+    .future-training {
+        width: 65%;
+    }
+
+    .footer-body {
+        padding: 50px 40px;
+        gap: 30px;
+    }
+
+    .footer-end {
+        padding: 30px 40px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 30px;
+    }
+
+    nav img {
+        height: 36px;
+    }
+
+    .hamburger {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar {
+        display: none;
+        width: 100%;
+        order: 3;
+        background-color: rgba(0, 0, 0, 0.95);
+        padding: 20px;
+        border-radius: 6px;
+        margin-top: 10px;
+    }
+
+    .navbar.active {
+        display: block;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .nav-action {
+        display: none;
+        width: 100%;
+        order: 4;
+        text-align: center;
+    }
+
+    .nav-action.active {
+        display: block;
+    }
+
+    .banner {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 50px;
+        padding: 0 40px 60px 40px;
+        gap: 40px;
+    }
+
+    .banner-para h1 {
+        width: 100%;
+        font-size: 44px;
+    }
+
+    .banner-para p {
+        width: 100%;
+    }
+
+    .icons {
+        transform: rotate(0deg);
+        padding-left: 0;
+    }
+
+    .icons a {
+        margin-left: 0;
+        margin-right: 20px;
+    }
+
+    .section-01 {
+        width: 90%;
+        left: 5%;
+        padding: 30px 15px;
+    }
+
+    .overview {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .overview hr {
+        display: none;
+    }
+
+    .members {
+        width: 45%;
+    }
+
+    .section-02 {
+        margin: 80px 0;
+        padding: 0 30px;
+    }
+
+    .section-02-main {
+        flex-direction: column;
+    }
+
+    .section-02-para {
+        width: 100%;
+    }
+
+    .section-card {
+        width: 100%;
+        flex-direction: column;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .card-img {
+        width: 280px;
+        margin-top: 20px;
+    }
+
+    .section-03-main {
+        padding: 70px 40px;
+        text-align: center;
+    }
+
+    .fam-brands {
+        flex-direction: column;
+        padding: 60px 30px;
+        text-align: center;
+    }
+
+    .brands {
+        width: 100%;
+    }
+
+    .line-02 {
+        margin: 20px auto;
+    }
+
+    .logo-imgs {
+        width: 100%;
+    }
+
+    .trophy {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .trophy-img img {
+        width: 100%;
+        max-width: 450px;
+        margin-top: 0;
+    }
+
+    .future-training {
+        width: 100%;
+    }
+
+    .footer-body {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .connect,
+    .mail-us,
+    .company {
+        width: 45%;
+    }
+
+    .footer-end {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        padding-bottom: 60px;
+    }
+
+    nav {
+        padding: 18px 20px;
+    }
+
+    nav img {
+        height: 32px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    li a {
+        font-size: 16px;
+    }
+
+    .banner {
+        padding: 0 20px 40px 20px;
+        margin-top: 30px;
+    }
+
+    .banner-para h1 {
+        font-size: 32px;
+    }
+
+    .section-01 {
+        margin-top: -50px;
+    }
+
+    .members {
+        width: 100%;
+    }
+
+    .members h1 {
+        font-size: 34px;
+    }
+
+    .intro h1,
+    .section-03 h1,
+    .our-offers h2,
+    .why-us h1,
+    .reviews h1,
+    .future-training h1 {
+        font-size: 28px;
+        width: 100%;
+    }
+
+    .rivalry {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .section-05,
+    .section-07 {
+        padding: 0 20px;
+    }
+
+    .course,
+    .offer-card,
+    .card-01,
+    .card-01 img,
+    .facility-card,
+    .facility-card-02,
+    .review-card {
+        width: 100%;
+    }
+
+    .card-body {
+        padding: 25px;
+    }
+
+    .speciality-01,
+    .speciality-02 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo-imgs img {
+        width: 140px;
+        height: auto;
+    }
+
+    .reviews {
+        padding: 60px 20px 40px 20px;
+    }
+
+    #sec-08-p br,
+    .intro h1 br,
+    .our-offers h2 br {
+        display: none;
+    }
+
+    .section-09 {
+        padding: 50px 25px;
+        margin: 50px 10px;
+    }
+
+    .footer-body {
+        flex-direction: column;
+        padding: 40px 25px;
+    }
+
+    .connect,
+    .company,
+    .mail-us {
+        width: 100%;
+    }
+
+    .footer-end {
+        padding: 25px 20px;
+    }
+
+    .footer-end-list {
+        flex-direction: column;
+        gap: 10px;
+        list-style: none;
+    }
+}
+/* Responsive design end */
